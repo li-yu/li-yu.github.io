@@ -1,0 +1,38 @@
+# 呵呵小鱼
+
+> 记录技术、管理与生活的个人博客
+
+## 其他文章
+
+- [一份来自 20 年前的 To-do List](https://liyuyu.cn/post/old-to-do-list/): 前几天，我妈在微信上给我发来一张照片。 泛黄的纸张，熟悉又有些陌生的字迹，仔细一看，居然是自己小时候写的一份上网计划。标题很简单，就两个字「上网」，下面还一本正经地标了序号：查&hellip;
+- [有效休息](https://liyuyu.cn/post/let-rest-be-rest/): 最近做了一个很小的调整，竟然带来了出乎意料的变化：调整午休的顺序。
+- [职场没有绝对公平](https://liyuyu.cn/post/no-fairness-in-the-workplace/): 最近又到了半年度绩效辅导面谈环节，每次和团队小伙伴聊完，总是感触颇多。
+- [前端，何去何从](https://liyuyu.cn/post/the-next-fe/): 前阵子有个外部团队来公司做分享，讲 AI 落地。 聊到一半，那个分享者突然说了一句：“前端其实没有价值了，AI 已经能替代，很多公司在裁了。”
+- [关于团队为什么没有分享欲的一些思考](https://liyuyu.cn/post/why-the-team-lacks-sharing-spirit/): 这几年，我一直在反复想一个问题：为什么团队里的人，好像都不太愿意分享。
+- [论加班文化](https://liyuyu.cn/post/hustle-culture/): 在这个行业待久了，慢慢习惯了一种很矛盾的氛围：大家一边抱怨加班，一边又默认它是正常的。
+- [我的 2025](https://liyuyu.cn/post/my-2025/): 光阴如骏马加鞭，日月如落花流水，2025 年转瞬已过。翻看这些年写下的年终总结，竟发现已经坚持了整整 10 年。
+- [Project Leader: 以终为始，自驱成长](https://liyuyu.cn/post/project-leader-yi-zhong-wei-shi-zi-qu-cheng-chang/): 项目的主心骨，不只是项目的执行者，更是团队节奏的掌舵人。
+- [App Widgets 设计与开发](https://liyuyu.cn/post/app-widgets-design-and-develop/): App 小部件（widgets）可以把重要的内容直接在桌面中呈现给用户，以提升用户在桌面获取信息与直达服务的效率。
+- [我的 2024](https://liyuyu.cn/post/my-2024/): 现在年终总结写的是越来越晚，其实很早就想开始写的，但是总被很多事情打断。就像过去的这一年，很多事情规划了，但是却没有完成。
+- [另一种 App 网页加载方式](https://liyuyu.cn/post/another-app-load-web/): 很多 App 都会有加载网页的场景
+- [我的 2023](https://liyuyu.cn/post/my-2023/): 这次年终总结比以往来得晚了些。
+- [面试官赋能培训总结](https://liyuyu.cn/post/summary-of-interviewer-training/): 人才是关键，商业成功 = 战略 x 组织能力，所以做好人才招聘是重中之重。
+- [我的 2022](https://liyuyu.cn/post/my-2022/): 这一年，过得有多苦，恐怕只有亲身经历的人才能体会。
+- [扫你码](https://liyuyu.cn/post/fuck-wx-scan/): 一个可能让你在微信里更舒服地扫码小工具。
+- [老爸手机被偷始末](https://liyuyu.cn/post/amazing-phone-story/): 8 月 28 号上午，一个陌生的来电打破了本该属于周末的轻松氛围，是老爸，借朋友的手机打给我，说手机刚被偷了，听得出来他很慌张。我安慰了下，让他不要担心，首要的事情是去补办手机卡（一张电信，一张移动），随后便挂了电话。
+- [一剪没](https://liyuyu.cn/post/one-clip-wiping/): 一个可能让剪贴板只被使用一次的 Android App。
+- [我的 2021](https://liyuyu.cn/post/my-2021/): 这一年发生了很多事情，陪小橙子的时间也越来越少，时间、精力和金钱让我变得很焦虑。
+- [群晖 Calibre-Web 折腾记](https://liyuyu.cn/post/synology-calibre-web-jour/): 这些年书没看几本，到处搜刮整理的电子书资源却达到了惊人的 1T 多，检索和查找书籍成了一个头疼的问题。书可以不看，但不能没有，于是开启了庞大的电子书整理之旅。
+- [Android 和 Java 的那些事](https://liyuyu.cn/post/android-and-java/): Java 语言应用非常广泛，最近几年更是快速迭代更新，那么 Android 的发展是否与之息息相关呢？身边很多人，包括我自己对于它们之间乱七八糟的关系也产生过很多疑问，希望这次能一一解惑!
+- [我的 2020](https://liyuyu.cn/post/my-2020/): 上周在公众号得知郭神要去苏州微软了，祝福的同时也感慨万千。2014 年的《第一行代码 第 1 版》，这本书彻底结束了我为期两年半的测试工程师生涯，2015 年初我辞职，离开深圳回到了苏州，正式走上了 Android 开发之路，然而。
+- [我的 2019](https://liyuyu.cn/post/my-2019/): 和往年一样，又到了写年终总结的时候，这一年发生了很多事情，最开心就是儿子出生了。
+- [RecyclerView 指定 Item 滚动居中显示](https://liyuyu.cn/post/RecyclerViewScrollToCenter/): 这是一个老生常谈的话题了。
+- [我的 2018](https://liyuyu.cn/post/My2018/): 年纪越大，感觉时间过得越快，要不是翻看手机相册，都不知道这一年是怎么过的。
+- [使用 WebSocket 实现 JsBridge](https://liyuyu.cn/post/WebSocketJsBridge/): 去年写了个简单的 Android 壳子程序在部门内部使用，借助壳子程序 JavaScript （以下简称 JS）可以高效地使用拍照、签名、二维码扫描等原生功能，为 Web 项目提供接近原生的体验。
+- [回顾几个 Java 关键字](https://liyuyu.cn/post/JavaKeywords/): 温故而知新，却还是那一套。
+- [使用 ViewDragHelper 实现图片下拽返回](https://liyuyu.cn/post/Dragback/): 微信的图片下拽返回功能在日常使用中非常方便，同时在很多 App 中都见到了类似的设计，可以说一旦习惯这种操作再也回不去了。
+- [我的 2017](https://liyuyu.cn/post/My2017/): 与往年不同，这一年生活成了我的全部。
+- [重构天气](https://liyuyu.cn/post/Refactor-fake-weather/): 时间过得很快，《假装看天气》这个小项目诞生已经有一年了，因为是练手项目，写完之后也没过多的维护，直到有一次在站酷上看到一个天气设计原型，我被她简洁又漂亮的 UI 惊艳到，进而有了重构天气模块的念头。 理想是丰满的，现实总是残酷的。
+- [生命的意义](https://liyuyu.cn/post/The-meaning-of-life/): 吃晚饭的时候，媳妇说，她们科室又有一位病人要”冬眠“了，我一阵唏嘘，感慨生命的脆弱，以及在病痛面前的无助，也就这几天，这位病人将通过输麻醉药和镇定剂的方式，缓慢放弃治疗，也就是她们说的“冬眠”。
+- [我的 2016](https://liyuyu.cn/post/My2016/): 下雨的圣诞节，一个人在宿舍宅了两天。天已经黑透了，习惯性的打开手机，纠结着是点外卖还是出去吃。我猛地意识到，2016 年就要过去了。
+- [Android Studio Live Templates](https://liyuyu.cn/post/android-studio-live-templates/): 本文翻译自 Writing More Code by Writing Less Code with Android Studio Live Templates
