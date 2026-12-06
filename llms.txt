@@ -4,7 +4,7 @@
 
 ## 其他文章
 
-- [一份来自 20 年前的 To-do List](https://liyuyu.cn/post/old-to-do-list/): 前几天，我妈在微信上给我发来一张照片。 泛黄的纸张，熟悉又有些陌生的字迹，仔细一看，居然是自己小时候写的一份上网计划。标题很简单，就两个字「上网」，下面还一本正经地标了序号：查&hellip;
+- [一份来自 20 年前的 To-do List](https://liyuyu.cn/post/old-to-do-list/): 前几天，我妈在微信上给我发来一张照片。
 - [有效休息](https://liyuyu.cn/post/let-rest-be-rest/): 最近做了一个很小的调整，竟然带来了出乎意料的变化：调整午休的顺序。
 - [职场没有绝对公平](https://liyuyu.cn/post/no-fairness-in-the-workplace/): 最近又到了半年度绩效辅导面谈环节，每次和团队小伙伴聊完，总是感触颇多。
 - [前端，何去何从](https://liyuyu.cn/post/the-next-fe/): 前阵子有个外部团队来公司做分享，讲 AI 落地。 聊到一半，那个分享者突然说了一句：“前端其实没有价值了，AI 已经能替代，很多公司在裁了。”
